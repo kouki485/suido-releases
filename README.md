@@ -4,9 +4,9 @@
 
 運用手順は [BOT_INSTRUCTIONS.md](BOT_INSTRUCTIONS.md) または配布版の `./suido bot-instructions` で確認できます。
 
-## 最新版 v2026.12.02.1
+## 最新版 v2026.12.02.2
 
-取込候補が少ないときは、`./suido kintone-check` で取得結果を診断できます。
+千葉県営水道の1件からのFAX送信、提出期限超過の案件の送信、専用様式のない局への共通様式の代用、「手動対応」の案件を戻す `./suido wf requeue-manual` を追加しました。取込候補が少ないときは、`./suido kintone-check` で取得結果を診断できます。
 
 - マニフェスト: https://github.com/kouki485/suido-releases/releases/latest/download/manifest.json
 - 配布アーカイブは、各 Release の Assets にあります。
