@@ -4,7 +4,9 @@
 
 運用手順は [BOT_INSTRUCTIONS.md](BOT_INSTRUCTIONS.md) または配布版の `./suido bot-instructions` で確認できます。
 
-## 最新版
+## 最新版 v2026.12.02.1
+
+取込候補が少ないときは、`./suido kintone-check` で取得結果を診断できます。
 
 - マニフェスト: https://github.com/kouki485/suido-releases/releases/latest/download/manifest.json
 - 配布アーカイブは、各 Release の Assets にあります。
