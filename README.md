@@ -4,9 +4,9 @@
 
 運用手順は [BOT_INSTRUCTIONS.md](BOT_INSTRUCTIONS.md) または配布版の `./suido bot-instructions` で確認できます。
 
-## 最新版 v2026.12.03.1
+## 最新版 v2026.12.03.2
 
-水道局の公開情報の変更チェック（`./suido change_check`）の誤検知を減らし、言い回しだけの変化や一時的な取得失敗では自動送信が止まらないようにしました。FAX の1枚目に「到着連絡希望」の送付状（送信元の連絡先つき）を付けるようにしました（`config/decisions.yaml` の `arrival_notice`。既定で有効。設定ファイルの書き換えは不要）。
+「再作成待ち」の案件が作り直されずに止まる不具合を直しました（次の `./suido wf cycle` の取込で作り直します。2時間を超えて残る場合は `./suido notify_check` が知らせます）。変更チェックの結果待ちだけが理由で要対応になったバッチは、変更チェック（`./suido change_check`）の結果が正常になると承認待ちへ自動で戻ります（人の承認なしには送信しません）。旧版が立てた停止フラグのうち「初回基準の目視確認待ち」「取得失敗」は、変更チェックの実行のたびに判定し直し、公式ページで確かめられたときだけ自動で外します（「変化あり」は従来どおり人が確認して解除）。設定ファイルの書き換えは不要です。
 
 - マニフェスト: https://github.com/kouki485/suido-releases/releases/latest/download/manifest.json
 - 配布アーカイブは、各 Release の Assets にあります。
