@@ -4,9 +4,9 @@
 
 運用手順は [BOT_INSTRUCTIONS.md](BOT_INSTRUCTIONS.md) または配布版の `./suido bot-instructions` で確認できます。
 
-## 最新版 v2026.12.03
+## 最新版 v2026.12.03.1
 
-FAXが話し中・応答なし・送信エラーで戻ったときの自動再送（確認は `./suido wf retry-fax`）、エラーになった案件を様式・FAX番号・水道局・項目を指定して送り直す `./suido wf retry`（現状の確認は `./suido wf case`）、faximo のアカウント停止を検知して送信を保留する機能（単独の確認は `./suido wf faximo-check`）を追加しました。
+水道局の公開情報の変更チェック（`./suido change_check`）の誤検知を減らし、言い回しだけの変化や一時的な取得失敗では自動送信が止まらないようにしました。FAX の1枚目に「到着連絡希望」の送付状（送信元の連絡先つき）を付けるようにしました（`config/decisions.yaml` の `arrival_notice`。既定で有効。設定ファイルの書き換えは不要）。
 
 - マニフェスト: https://github.com/kouki485/suido-releases/releases/latest/download/manifest.json
 - 配布アーカイブは、各 Release の Assets にあります。
